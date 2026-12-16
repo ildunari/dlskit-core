@@ -1,0 +1,3 @@
+import DLSCLIKit
+
+DLSKitCommand.main()
